@@ -1,0 +1,31 @@
+﻿# Flutter/Dart
+build/
+**/build/
+.dart_tool/
+**/.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.metadata
+
+# IDE
+**/*.iml
+**/*.ipr
+**/*.iws
+.idea/
+.vscode/
+
+# Mac/Linux
+.DS_Store
+
+# Android Studio/Gradle
+android/.gradle/
+android/local.properties
+ios/Pods/
+
+# Generated files
+pr5auto.iml
+packages/car_utils/.dart_tool/
+packages/car_utils/pubspec.lock
+pubspec.lock
